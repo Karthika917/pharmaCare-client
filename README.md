@@ -1,16 +1,33 @@
-# React + Vite
+# PharmaCare – Intelligent Pharmacy Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+PharmaCare is a full-stack pharmacy management system designed to handle inventory, billing, and user operations efficiently. It automates critical workflows like stock tracking, expiry monitoring, and billing to reduce manual effort and improve accuracy.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* Role-based authentication with separate dashboards for Admin and Staff
+* Batch-wise inventory tracking with expiry alerts
+* Automated stock management with real-time updates
+* Medicine return workflow with stock and billing adjustments
+* Invoice generation with discount handling
+* Automatic stock deduction during sales
+* Alerts for low stock and critical inventory levels
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+* Frontend: React.js, Tailwind CSS
+* Backend: Node.js, Express.js
+* Database: MongoDB
+* Authentication: JWT
+* Deployment: Vercel (Frontend), Render (Backend)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Live Demo
+
+https://pharma-care-client-zsbg.vercel.app/
+
+## Key Highlights
+
+* Built a 32-feature system across 6 modules covering inventory, billing, and user management
+* Implemented independent workflows for multiple user roles without data conflicts
+* Designed REST APIs for seamless frontend-backend communication
