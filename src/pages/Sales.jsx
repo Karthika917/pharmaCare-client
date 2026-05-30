@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { FiSearch, FiFilter, FiFileText, FiEye, FiX, FiRefreshCcw } from 'react-icons/fi';
 import { toast } from 'react-toastify';
 import { getSalesHistoryApi } from '../../Services/allApi';
-import ReturnRequestModal from '../components/returnRequestModal';
+import ReturnRequestModal from '../components/ReturnRequestModal'
 import ReturnDetailsModal from '../components/ReturnDetailsModal';
 
 const Sales = () => {
